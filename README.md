@@ -27,6 +27,7 @@ npm install quill-quicklinks quill@2.0.3 react@16.13.1 react-dom@16.13.1
 
 ```tsx
 import { QuillEditor } from 'quill-quicklinks';
+import 'quill-quicklinks/dist/index.css';
 
 function App() {
   return (

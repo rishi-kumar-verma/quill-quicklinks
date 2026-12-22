@@ -1,8 +1,8 @@
-import Quill from 'quill/core';
+import Quill from 'quill';
 
-const BaseLink = Quill.import('formats/link') as typeof Quill.import('blots/embed');
+const BaseLink = Quill.import('formats/link') as any;
 
-class CustomLink extends (BaseLink as any) {
+class CustomLink extends BaseLink {
   static create(value: string | { href: string; [key: string]: any }) {
     const node = super.create(value) as HTMLElement;
 

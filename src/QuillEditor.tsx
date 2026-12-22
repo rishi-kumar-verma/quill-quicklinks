@@ -1,5 +1,5 @@
 import * as React from 'react';
-import Quill from 'quill/core';
+import Quill from 'quill';
 import QuickLinksMenu from './QuickLinksMenu';
 import 'quill/dist/quill.snow.css';
 import './formats/CustomLink';

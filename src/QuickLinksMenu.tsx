@@ -1,5 +1,5 @@
 import * as React from "react";
-import Quill from "quill/core";
+import Quill from "quill";
 
 type QuickLink = {
   label: string;
@@ -29,7 +29,8 @@ const QuickLinksMenu: React.FC<Props> = ({
 }) => {
   const insertLink = (link: QuickLink) => {
     if (quill) {
-      const range = quill.getSelection();
+      // Focus the editor first, so this works before the user has clicked in it.
+      const range = quill.getSelection(true);
       if (range) {
         const module = link.module || defaultModule;
         const value = link.attributes
