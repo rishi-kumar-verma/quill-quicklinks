@@ -2,20 +2,13 @@
 
 A React 16.13-compatible wrapper for Quill 2.0.3 with custom QuickLinks above the toolbar.
 
-## Install
-
-```bash
-npm install quill-quicklinks
-
-
-```md
 ## ✨ Features
 
 - React 16.13 compatible
 - Quill 2.0.3 modular integration
 - Optional QuickLinks menu above toolbar
 - Dynamic module injection (e.g., 'link', 'mention')
-- Toggle QuickLinks visibility via `show` prop
+- Toggle QuickLinks visibility via the `showQuickLinksMenu` prop
 
 ## 🚀 Installation
 
@@ -48,12 +41,12 @@ function App() {
 
 ## 📦 Props
 
-| Prop           | Type                     | Description                                      |
-|----------------|--------------------------|--------------------------------------------------|
-| `show`         | `boolean`                | Show/hide the QuickLinks menu                   |
-| `modules`      | `Record<string, any>`    | Quill modules config (e.g., toolbar, clipboard) |
-| `quickLinks`   | `QuickLink[]`            | Array of links to inject                        |
-| `defaultModule`| `string`                 | Fallback module name (default: `'link'`)        |
+| Prop                 | Type                  | Description                                     |
+|----------------------|-----------------------|-------------------------------------------------|
+| `showQuickLinksMenu` | `boolean`             | Show/hide the QuickLinks menu (default: `true`) |
+| `modules`            | `Record<string, any>` | Quill modules config (e.g., toolbar, clipboard) |
+| `quickLinks`         | `QuickLink[]`         | Array of links to inject                        |
+| `defaultModule`      | `string`              | Fallback module name (default: `'link'`)        |
 
 ---
 
@@ -79,7 +72,7 @@ function App() {
 /**
  * A React wrapper for Quill 2.0.3 with optional QuickLinks menu.
  *
- * @param show - Whether to show QuickLinksMenu
+ * @param showQuickLinksMenu - Whether to show QuickLinksMenu
  * @param modules - Quill modules configuration
  * @param quickLinks - Array of links to inject
  * @param defaultModule - Default module for QuickLinks (e.g., 'link')

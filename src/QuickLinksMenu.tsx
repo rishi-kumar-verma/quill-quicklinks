@@ -48,7 +48,7 @@ const QuickLinksMenu: React.FC<Props> = ({
   return (
     <div style={{ marginBottom: "8px" }}>
       {quickLinks.map((link, i) => (
-        <button key={i} onClick={() => insertLink(link)}>
+        <button key={i} type="button" onClick={() => insertLink(link)}>
           {link.label}
         </button>
       ))}
